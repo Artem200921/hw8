@@ -1,11 +1,11 @@
 import React from "react";
 import { Section } from "./Section";
-import { Statistic } from "../styles/Statistic.js";
+import { Statistic as StatisticStyled } from "../styles/Statistic.js";
 
 export class Statistic extends React.Component {
   render() {
     return (
-      <Statistic>
+      <StatisticStyled>
         <Section title="Statistic">
           <p>Good: {this.props.good} </p>
           <p>Neutral: {this.props.neutral} </p>
@@ -13,7 +13,7 @@ export class Statistic extends React.Component {
           <p>Total: {this.props.total} </p>
           <p>Positive feedback: {this.props.positive}%</p>
         </Section>
-      </Statistic>
+      </StatisticStyled>
     );
   }
 }
